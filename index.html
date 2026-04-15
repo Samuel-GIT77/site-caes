@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Raças Favoritas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🐶 Raças Favoritas</h1>
+</header>
+
+<div class="controls">
+  <input type="text" id="search" placeholder="Buscar raça...">
+  <button onclick="toggleDark()">🌙</button>
+  <button onclick="mostrarFavoritos()">❤️</button>
+  <button onclick="render(dogs)">🏠</button>
+</div>
+
+<main class="container" id="dogs"></main>
+
+<script src="script.js"></script>
+</body>
+</html>
